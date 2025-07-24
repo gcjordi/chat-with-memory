@@ -1,0 +1,7 @@
+{
+  "ChatWithMemoryStack": {
+    "UserPoolClientId": "37v34hi2r33l511eafcdshbfu1",
+    "UserPoolId": "us-east-1_ZtqbU87zI",
+    "LambdaUrl": "https://icgatyo4j3hwgbvuezv4kld4au0gbery.lambda-url.us-east-1.on.aws/"
+  }
+}

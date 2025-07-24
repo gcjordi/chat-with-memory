@@ -1,0 +1,23 @@
+{
+  "name": "chat-with-memory",
+  "version": "1.0.0",
+  "description": "Chat application with memory using AWS Lambda, Bedrock, and Mem0",
+  "private": true,
+  "workspaces": [
+    "lambda",
+    "web"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "build:lambda": "npm run build --workspace=lambda",
+    "build:web": "npm run build --workspace=web",
+    "deploy": "cdk deploy",
+    "test": "npm run test --workspaces"
+  },
+  "devDependencies": {
+    "aws-cdk": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+} 
